@@ -1,0 +1,9 @@
+beautifulsoup4==4.6.3
+graphviz==0.9
+matplotlib
+numpy
+glob2
+requests
+pandas
+google-play-scraper
+scipy
